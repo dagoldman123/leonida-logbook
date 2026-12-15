@@ -1,0 +1,1 @@
+# Leonida Logbook\n\nUnofficial GTA 6 checklist (map areas, missables by chapter, 100% list). Not made by or linked to Rockstar Games or Take-Two. Data comes from player guides listed in the app.\n
